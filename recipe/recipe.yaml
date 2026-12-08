@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mypy-boto3-sts
-  version: "1.44.17"
+  version: "1.44.20"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/mypy_boto3_sts-${{ version }}.tar.gz
-  sha256: 3a69359e87c3a451f4d5bc60d0e17bebee36c1c9c8de6f8e746b815dcebd62d2
+  sha256: 1a27e43d2e33c0fa6901a480be984b6d34a0111b6a80bb29e07795e29ef05927
 
 build:
   number: 0
